@@ -1,0 +1,11 @@
+# Thư mục `include/` — Header Files (Firmware YoloUNO ESP32-S3)
+
+Chứa các file khai báo cấu hình phần cứng, cấu trúc dữ liệu dùng chung và nguyên mẫu hàm cho các tác vụ FreeRTOS trong thư mục `src/`:
+
+- `config.h`: Khai báo chân GPIO (siêu âm, Servo, PIR, ánh sáng, IR, đèn USB, Relay, NeoPixel, I2C), ngưỡng cảm biến, phiên bản firmware (`FW_VERSION`) và thông số mạng/Wi-Fi.
+- `app_state.h`: Định nghĩa cấu trúc trạng thái hệ thống `SystemState`, các enum (`SysMode`, `GateState`) và `Mutex` đồng bộ giữa các task FreeRTOS.
+- `gate_security.h`: Khai báo tác vụ `Task_GateSecurity` (Khu 1 – Cổng tự động & An ninh).
+- `living_room.h`: Khai báo tác vụ `Task_LivingRoom` (Khu 2 – PIR, ánh sáng, đèn USB & Remote IR).
+- `climate_control.h`: Khai báo tác vụ `Task_ClimateAndLCD` (Khu 3 – DHT20, quạt/LED & Relay).
+- `network_manager.h`: Khai báo tác vụ mạng (Wi-Fi AP/STA, Webserver local, OTA `/update` & giao tiếp Serial JSON).
+- `ui_display.h`: Khai báo hàm hiển thị màn hình LCD 16×2 và dải LED NeoPixel.

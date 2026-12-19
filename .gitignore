@@ -1,0 +1,20 @@
+# PlatformIO / Build artifacts
+.pio/
+.vscode/
+
+# Python virtual environments & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime data (tu sinh khi chay PC Gateway)
+pc_gateway/events.csv
+pc_gateway/latest_state.json
+pc_gateway/cmd_queue.json
+
+# OS / Editor temporary files
+.DS_Store
+Thumbs.db
+*.log

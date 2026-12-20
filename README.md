@@ -131,5 +131,5 @@ Sau khi nạp code, mạch YoloUNO phát sóng Wi-Fi tên **`SmartHome-3Zones`**
   - Truy cập `http://<IP_MẠCH>/update`, chọn file `.bin` phiên bản mới đã build từ PlatformIO và nhấn tải lên. Mạch tự khởi động lại và chạy phiên bản mới.
 
 ### III. Link video demo & CoreIoT Dashboard:
-- Video Demo: `[Điền URL video sau khi quay]`
-- Dashboard CoreIoT (nếu công khai): `[Điền URL dashboard nếu có]`
+- Video Demo: `https://drive.google.com/file/d/1gkVUUtZLE30F3Fq4_xRmT-lSr65ZFKYp/view?usp=sharing`
+- Dashboard CoreIoT (nếu công khai): `https://app.coreiot.io/dashboard/b12eb640-f275-11f1-8f3c-9d5fb269b645?publicId=4f2693b0-d29e-11f1-9298-f795494fee72`
